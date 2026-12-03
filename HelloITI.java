@@ -1,12 +1,16 @@
 class HelloITI {
 	public static void main(String[] args) {
-		printHelloITI();
+		printprintMyName();
 		printHelloGit
 	}
 	
 	public void printHelloITI() {
 		System.out.println("Hello ITI");
 		System.out.println("Hello nada");
+		System.out.println("Youssef");
+  }
+	public void printMyName() {
+		System.out.println("Hello Ghada");
 	}
 
 	public void printHelloGit() {
