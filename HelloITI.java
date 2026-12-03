@@ -6,6 +6,7 @@ class HelloITI {
 	
 	public void printMyName() {
 		System.out.println("Hello Ghada");
+		System.out.println("conflict");
 	}
 
 	public void printHelloGit() {
