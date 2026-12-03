@@ -4,6 +4,10 @@ class HelloITI {
 		printHelloGit
 	}
 	
+	public void printHelloITI() {
+		System.out.println("Hello ITI");
+		System.out.println("Youssef");
+  }
 	public void printMyName() {
 		System.out.println("Hello Ghada");
 	}
